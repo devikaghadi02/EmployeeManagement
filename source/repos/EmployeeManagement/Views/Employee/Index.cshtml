@@ -1,0 +1,33 @@
+﻿@model IEnumerable<EmployeeManagement.Models.Employee>
+<!--tells the view it will recieve a list of employees-->
+
+<h2>Employee List</h2>
+
+<a href="/Employee/Create">Add New Employee</a>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Contract</th>
+        <th>Address</th>
+        <th>Active</th>
+        <th>Actions</th>
+    </tr>
+    @foreach (var emp in Model)
+    {
+        <tr>
+            <td>@emp.EmployeeID</td>
+            <td>@emp.EmployeeName</td>
+            <td>@emp.EmailID</td>
+            <td>@emp.ContactNo</td>
+            <td>@emp.Address</td>
+            <td>@emp.IsActive</td>
+            <td>
+                <a href="/Employee/Edit/@emp.EmployeeID">Edit</a> | 
+                <a href="/Employee/Delete/@emp.EmployeeID">Delete</a>
+            </td>
+        </tr>
+    }
+</table>

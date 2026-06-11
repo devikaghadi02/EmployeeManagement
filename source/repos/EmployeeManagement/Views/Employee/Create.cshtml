@@ -1,0 +1,37 @@
+﻿@model EmployeeManagement.Models.Employee
+<!-- tells the view it will work with a single employee -->
+
+<h2>Add New Employee</h2>
+
+<form method="post" action="/Employee/Create">
+    <table>
+        <tr>
+            <td>Name</td>
+            <td><input type="text" name="EmployeeName" /></td>
+        </tr>
+        <tr>
+            <td>Email</td>
+            <td><input type="text" name="EmailID" /></td>
+        </tr>
+        <tr>
+            <td>Contact No</td>
+            <td><input type="text" name="ContactNo" /></td>
+        </tr>
+        <tr>
+            <td>Address</td>
+            <td><input type="text" name="Address" /></td>
+        </tr>
+        <tr>
+            <td>Created By</td>
+            <td><input type="text" name="CreatedBy" /></td>
+        </tr>
+        <tr>
+            <td>Is Active</td>
+            <td><input type="checkbox" name="IsActive" value="true"/></td>
+        </tr>
+        <tr>
+            <td><button type="submit">Save</button></td>
+            <td><a href="/Employee/Index">Cancel</a></td>
+        </tr>
+    </table>
+</form>

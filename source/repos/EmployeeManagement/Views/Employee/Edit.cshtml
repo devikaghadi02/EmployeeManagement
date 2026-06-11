@@ -1,0 +1,42 @@
+﻿@model EmployeeManagement.Models.Employee
+<!--single employee whose data will be pre-filled in the form-->
+
+<h2>Edit Employee</h2>
+
+<form method="post" action="/Employee/Edit">
+    <input type="hidden" name="EmployeeID" value="@Model.EmployeeID" />
+    <input type="hidden" name="CreatedBy" value="@Model.CreatedBy" />
+    <input type="hidden" name="CreatedDate" value="@Model.CreatedDate" />
+
+    <table>
+        <tr>
+            <td>Name</td>
+            <td><input type="text" name="EmployeeName" value="@Model.EmployeeName" /></td>
+        </tr>
+        <tr>
+            <td>Email</td>
+            <td><input type="text" name="EmailID" value="@Model.EmailID" /></td>
+        </tr>
+        <tr>
+            <td>Contact No</td>
+            <td><input type="text" name="ContactNo" value="@Model.ContactNo" /></td>
+        </tr>
+        <tr>
+            <td>Address</td>
+            <td><input type="text" name="Address" value="@Model.Address" /></td>
+        </tr>
+        <tr>
+            <td>Updated By</td>
+            <td><input type="text" name="UpdatedBy" value="@Model.UpdatedBy" /></td>
+        </tr>
+        <tr>
+            <td>Is Active</td>
+            <td><input type="checkbox" name="IsActive" value="true" @(Model.IsActive ? "checked" : "") /></td>
+        </tr>
+        <tr>
+            <td><button type="submit">Update</button></td>
+            <td><a href="/Employee/Index">Cancel</a></td>
+        </tr>
+    </table>
+   
+</form>
