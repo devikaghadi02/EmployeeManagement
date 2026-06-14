@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\HP\\source\\repos\\EmployeeManagement\\EmployeeManagement.csproj": {}
+    "C:\\Users\\HP\\source\\repos\\NewEmployeeManagement\\source\\repos\\EmployeeManagement\\EmployeeManagement.csproj": {}
   },
   "projects": {
-    "C:\\Users\\HP\\source\\repos\\EmployeeManagement\\EmployeeManagement.csproj": {
+    "C:\\Users\\HP\\source\\repos\\NewEmployeeManagement\\source\\repos\\EmployeeManagement\\EmployeeManagement.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\HP\\source\\repos\\EmployeeManagement\\EmployeeManagement.csproj",
+        "projectUniqueName": "C:\\Users\\HP\\source\\repos\\NewEmployeeManagement\\source\\repos\\EmployeeManagement\\EmployeeManagement.csproj",
         "projectName": "EmployeeManagement",
-        "projectPath": "C:\\Users\\HP\\source\\repos\\EmployeeManagement\\EmployeeManagement.csproj",
+        "projectPath": "C:\\Users\\HP\\source\\repos\\NewEmployeeManagement\\source\\repos\\EmployeeManagement\\EmployeeManagement.csproj",
         "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\HP\\source\\repos\\EmployeeManagement\\obj\\",
+        "outputPath": "C:\\Users\\HP\\source\\repos\\NewEmployeeManagement\\source\\repos\\EmployeeManagement\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
